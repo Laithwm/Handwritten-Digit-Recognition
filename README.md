@@ -41,7 +41,7 @@ jupyter notebook notebooks/handwritten_digit_recognition.ipynb
 ---
 
 ## 📊 Results
-- Dense Neural Network → ~99.2% accuracy  
+- Dense Neural Network → ~98.1% validation accuracy  
 - CNN Model → **99.33% test accuracy**  
 - Most errors occurred between visually similar digits (e.g., 4 vs 9).  
 - Precision, recall, and F1-scores were all above 0.99.
